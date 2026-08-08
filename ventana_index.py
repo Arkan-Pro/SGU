@@ -114,3 +114,5 @@ class VentanaIndex(ctk.CTk):
 if __name__ == "__main__":
     sgu = VentanaIndex()
     sgu.mainloop()
+    
+#cambio

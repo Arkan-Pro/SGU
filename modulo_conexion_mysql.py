@@ -75,3 +75,5 @@ class ConexionMySQL:
         if self.connection and self.connection.is_connected():
             self.connection.close()
             
+#cambio
+            

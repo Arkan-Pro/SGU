@@ -15,5 +15,6 @@ def mostrar_creditos():
         f"Créditos © {año_actual}\nDesarrollado por:{python_hack}\nTodos los derechos reservados."
     )
 
+#cambio
 
     

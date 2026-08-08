@@ -76,3 +76,5 @@ class ventana_principal(ctk.CTk):
 if __name__ == "__main__":
     sgu = ventana_principal()
     sgu.mainloop()
+    
+#cambio

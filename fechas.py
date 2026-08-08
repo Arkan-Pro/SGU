@@ -96,3 +96,5 @@ hoy = date.today()
 dias_para_lunes = (0 - hoy,weekday() + 7) % 7 #0 es Lunes
 proximo_lunes = hoy + timedelta(days=dias_para_lunes)
 print(f"el proximo lunes será: {proximo_lunes.strftime('%d de %B del %Y')}")
+
+#cambio

@@ -9,3 +9,5 @@ def resource_path(relative_path):
     except Exception:
         base_path = os.path.abspath(".")  # En desarrollo, usar la carpeta actual
     return os.path.join(base_path, relative_path)
+
+#cambio
