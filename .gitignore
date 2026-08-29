@@ -2,10 +2,12 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.pyo
+*.pyd
 
 # Environments
 .env
-.venv
+.venv/
 env/
 venv/
 ENV/
